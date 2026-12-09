@@ -123,7 +123,7 @@ python scripts/check_playbook.py
 Saída esperada:
 
 ```text
-arquivos markdown: 23
+arquivos markdown: 24
 links relativos verificados: 41
 estrutura, termos e links: ok
 ```
@@ -160,5 +160,5 @@ Incident response playbook for the fictional `loja_01` company. It provides seve
 actionable runbooks (detection/triage, containment, evidence, eradication, LGPD
 notification, communication, post-incident), LGPD/ANPD templates, RACI, metrics and a
 full tabletop exercise with synthetic data. The guiding rule is to contain fast while
-preserving evidence before remediation. A dependency-free Python script verifies 23
+preserving evidence before remediation. A dependency-free Python script verifies 24
 Markdown files, 41 relative links, required artifacts and forbidden terms in CI.
