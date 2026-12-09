@@ -20,6 +20,7 @@ REQUIRED = [
     ".env.example",
     "docs/ARCHITECTURE.md",
     "docs/INCIDENT_RESPONSE.md",
+    "docs/SECURITY_MODEL.md",
     "docs/MATRIZ-RACI.md",
     "docs/REGULATORIO.md",
     "runbooks/01-deteccao-e-triagem.md",
